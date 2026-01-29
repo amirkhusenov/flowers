@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7c5d8" />
+  <title>Самое хрустящее бизе — PIONFLO</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./main.js" defer></script>
+</head>
+
+<body class="page page--product">
+  <main class="page__main">
+    <div class="container">
+      <article class="card" aria-label="Карточка товара" data-product-id="p1" data-product-title="Самое хрустящее бизе"
+        data-product-price="10400" data-product-img="./img/flowers.avif">
+        <div class="card__media">
+          <img class="card__img" src="./img/flowers.avif" alt="Самое хрустящее бизе" loading="eager" />
+        </div>
+
+        <div class="card__body">
+          <h1 class="card__title">Самое хрустящее бизе</h1>
+          <div class="card__price">10 400 ₽</div>
+          <p class="card__text">
+            Каждый букет мы собираем для вас с любовью и заботой!
+          </p>
+          <ul class="card__list">
+            <li class="card__item">Оперативная доставка, бесплатно от 3000 ₽</li>
+            <li class="card__item">Свежие поставки каждый день</li>
+            <li class="card__item">Рекомендации по уходу в комплекте к каждому букету</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="card-actions" aria-label="Действия">
+        <a class="card-actions__btn" href="./index.html">Все букеты</a>
+        <a class="card-actions__btn" href="https://wa.me/" target="_blank" rel="noopener noreferrer">
+          Заказать в WhatsApp
+        </a>
+        <a class="card-actions__btn" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+          Заказать в TG
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <div class="action-bar" aria-label="Панель действий">
+    <a class="action-bar__btn action-bar__btn--side" href="./index.html" aria-label="Каталог">
+      <img class="action-bar__icon-img" src="./img/icon/back.svg" alt="" aria-hidden="true" decoding="async">
+    </a>
+    <button class="action-bar__btn action-bar__btn--main" type="button" data-cart-add>ДОБАВИТЬ В КОРЗИНУ</button>
+    <a class="action-bar__btn action-bar__btn--side" href="./cart.html" aria-label="Корзина">
+      <img class="action-bar__icon-img" src="./img/icon/basket.svg" alt="" aria-hidden="true" decoding="async">
+      <span class="action-bar__count" data-cart-count aria-label="Товаров в корзине"></span>
+    </a>
+  </div>
+</body>
+
+</html>

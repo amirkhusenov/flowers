@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7c5d8" />
+  <title>Оформление — PIONFLO</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./main.js" defer></script>
+</head>
+
+<body class="page page--checkout">
+  <main class="page__main">
+    <div class="container">
+      <div class="cart-page">
+        <div class="cart-page__head">
+          <button class="cart-page__back" type="button" data-back aria-label="Назад">
+            <img class="cart-page__back-icon" src="./img/icon/back.svg" alt="" aria-hidden="true" decoding="async" />
+            <span class="cart-page__back-text">Назад</span>
+          </button>
+        </div>
+
+        <h1 class="cart-page__title">Оформление</h1>
+
+        <form class="checkout" data-checkout-form>
+          <div class="checkout__grid">
+            <div class="checkout__field">
+              <label class="checkout__label" for="c-name">Имя</label>
+              <input class="checkout__input" id="c-name" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="checkout__field">
+              <label class="checkout__label" for="c-phone">Телефон</label>
+              <input class="checkout__input" id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                required />
+            </div>
+
+            <div class="checkout__field">
+              <label class="checkout__label" for="c-email">Почта</label>
+              <input class="checkout__input" id="c-email" name="email" type="email" autocomplete="email" />
+            </div>
+
+            <div class="checkout__field checkout__field--switch">
+              <label class="checkout__switch">
+                <input class="checkout__switch-input" type="checkbox" name="recipient_different"
+                  data-recipient-toggle />
+                <span class="checkout__switch-text">Получатель не совпадает с заказчиком</span>
+              </label>
+            </div>
+
+            <div class="checkout__field checkout__field--recipient is-hidden" data-recipient-field>
+              <label class="checkout__label" for="c-recipient-phone">Телефон получателя</label>
+              <input class="checkout__input" id="c-recipient-phone" name="recipient_phone" type="tel" inputmode="tel"
+                autocomplete="tel" />
+            </div>
+
+            <div class="checkout__field">
+              <label class="checkout__label" for="c-ready-date">Необходимая дата готовности заказа</label>
+              <input class="checkout__input" id="c-ready-date" name="ready_date" type="date" required />
+            </div>
+
+            <div class="checkout__field">
+              <span class="checkout__label">Время доставки / самовывоза</span>
+              <div class="checkout__row">
+                <label class="checkout__radio">
+                  <input class="checkout__radio-input" type="radio" name="method" value="delivery" required />
+                  <span class="checkout__radio-text">Доставка</span>
+                </label>
+                <label class="checkout__radio">
+                  <input class="checkout__radio-input" type="radio" name="method" value="pickup" required />
+                  <span class="checkout__radio-text">Самовывоз</span>
+                </label>
+                <input class="checkout__input checkout__input--time" name="time" type="time" required />
+              </div>
+            </div>
+
+            <div class="checkout__field checkout__field--wide">
+              <label class="checkout__label" for="c-comment">Комментарий к заказу</label>
+              <textarea class="checkout__textarea" id="c-comment" name="comment" rows="3"></textarea>
+            </div>
+
+            <div class="checkout__field checkout__field--wide">
+              <label class="checkout__label" for="c-note">Записка</label>
+              <textarea class="checkout__textarea" id="c-note" name="note" rows="3"></textarea>
+            </div>
+          </div>
+
+          <div class="checkout__actions">
+            <button class="cart__btn" type="button" data-back>Назад</button>
+            <button class="cart__btn cart__btn--primary" type="submit" data-confirm>Подтвердить</button>
+          </div>
+
+          <p class="checkout__hint" data-checkout-hint hidden>Заполните обязательные поля.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
