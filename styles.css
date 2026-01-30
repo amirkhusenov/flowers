@@ -124,21 +124,33 @@ a {
   font-weight: 700;
 }
 
+@media (max-width: 600px) {
+  .chips {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  .chips__item {
+    justify-content: center;
+    width: min(520px, 100%);
+  }
+}
+
 /* catalog grid */
 .catalog {
   padding: 6px 0 40px;
 }
 
 .catalog__grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 4vw, 30px);
   padding: 10px 0 30px;
 }
 
 .product {
-  width: min(300px, 100%);
+  width: 100%;
 }
 
 .product__media {
@@ -158,16 +170,25 @@ a {
 
 .product__title {
   margin: 12px 0 6px;
-  font-size: 20px;
+  font-size: 24px;
 }
 
 .product__price {
-  font-size: 20px;
+  font-size: 24px;
   color: var(--pink);
   font-weight: 700;
 }
 
-/* product page */
+.catalog__grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1019px) {
+  .catalog__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .page--product .page__main {
   padding-bottom: calc(130px + var(--bottom-safe));
 }
@@ -657,33 +678,60 @@ a {
   display: none !important;
 }
 
-@media (min-width: 1020px) {
+/* base: desktop */
+.chips {
+  flex-wrap: nowrap;
+}
+
+.card {
+  display: flex;
+  gap: 26px;
+  align-items: start;
+  padding: 14px 0 26px;
+}
+
+.card__media {
+  flex: 0 0 50%;
+  max-width: 50%;
+  width: auto;
+  aspect-ratio: 1 / 1;
+  margin: 0;
+}
+
+.card__body {
+  flex: 0 0 50%;
+  padding: 6px 0 0;
+}
+
+.card__img {
+  aspect-ratio: 1 / 1;
+}
+
+@media (max-width: 1019px) {
   .chips {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
   }
 
-  /* product: image left, content right */
   .card {
-    display: flex;
-    gap: 26px;
-    align-items: start;
-    padding: 14px 0 26px;
+    display: block;
+    padding: 4px 0 26px;
   }
 
   .card__media {
-    flex: 0 0 50%;
-    max-width: 50%;
-    width: auto;
-    aspect-ratio: 1 / 1;
-    margin: 0;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
   }
 
   .card__body {
-    flex: 0 0 50%;
-    padding: 6px 0 0;
+    padding: 10px 4px 0;
   }
 
-  .card__img {
-    aspect-ratio: 1 / 1;
+  .product__title {
+    font-size: 16px;
+  }
+
+  .product__price {
+    font-size: 20px;
   }
 }
